@@ -57,6 +57,7 @@
 | 2026-12-02 | Puntatori e funzioni: passaggio per puntatore e per valore. Esempio di `Cerchio(R, &X, &y)` e `polare(x, y, &r, &theta)`. (1ª ora) | [lavagna](material/2026-12-02-lezione-passaggio-puntatore-lavagna.pdf), [pdf](material/2026-12-02-lezione-passaggio-puntatore.pdf) | [cerchio_valore.c](material/cerchio_valore.c), [cerchio_f.c](material/cerchio_f.c), [cerchio_f.py](material/cerchio_f.py), [polare_pp.c](material/polare_pp.c) |
 | 2026-12-02 | Array e Funzioni. Array 1D e 2D come argomento di funzioni. Esempi di `media()`, `stampa()`, `inizializza()`, `baricentro()`. (2ª ora) | [lavagna](material/2026-12-02-lezione-array-funzioni-lavagna.pdf), [pdf](material/2026-12-02-lezione-array-funzioni.pdf) | [vettori.c](material/vettori.c), [particelle.c](material/particelle.c), [disco.c](material/disco.c) |
 | 2026-12-04 | Metodo hit&miss per la generazione di numeri casuali secondo una distribuzione di probabilità f(x) | [lavagna](material/2026-12-04-lezione-hitnmiss-lavagna.pdf), [pdf](material/2026-12-04-lezione-hitnmiss.pdf) | [generatore.c](material/generatore.c), [generatore.py](material/generatore.py), [errore_hitmiss.c](material/errore_hitmiss.c), [errore_hitmiss.py](material/errore_hitmiss.py) |
+| 2026-12-09 | Metodi di integrazione numerica. Confronto tra hit&miss, Monte Carlo, Rettangoli, Punto di mezzo, Trapezio. Stime dell'errore in funzione del numero di punti. | [pdf](material/2026-12-09-lezione-integrazione-numerica.pdf) |  |
 
 
 <!--
