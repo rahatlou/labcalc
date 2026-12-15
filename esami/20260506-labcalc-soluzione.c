@@ -18,7 +18,7 @@ int main() {
     FILE *fp;
 
     /* Inizializzazione del generatore di numeri casuali */
-    srand(time(NULL));
+    srand48(time(NULL));
 
     /* 1. Acquisizione e validazione input */
     inserimento(&talto, &tbasso);
@@ -87,7 +87,7 @@ void inizializza(double t[], double talto, double tbasso) {
 
         /* Generazione numero casuale uniforme tra Tbasso e Talto */
         t[i] = tbasso +
-               ((double) rand() / RAND_MAX) * (talto - tbasso);
+               drand48() * (talto - tbasso);
     }
 }
 
