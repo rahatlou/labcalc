@@ -13,6 +13,7 @@
 | 2025-11-25/27/28 | Generazione di numeri casuali, array, calcolo della media e grafica con Python. | [pdf](material/esercitazione-07.pdf), [masterchef.c](material/masterchef.c), [grani.py](material/grani.py), [masterchef_with_func.c](material/masterchef_with_func.c) |
 | 2025-12-01/04/05 | Array 1D e 2D e funzioni con puntatori. Grafica con Python. | [pdf](material/esercitazione-08.pdf), [collision.c](material/collision.c), [collision.py](material/collision.py) |
 | 2025-12-15/18/19 | Album di figurine. Esercitazione su tutti gli argomenti del corso. | [pdf](material/esercitazione-09.pdf), [figurine.c](material/figurine.c) |
+| 2026-01-08/09/12 | Esercitazioni individuali valutate: volume di un solido con il metodo hit & miss (a: paraboloide, b: ellissoide, c: sfera). | [testo a](material/2025-esercitazione-10-a.pdf), [testo b](material/2025-esercitazione-10-b.pdf), [testo c](material/2025-esercitazione-10-c.pdf); soluzioni: [a.c](material/2025-esercitazione-10-a-soluzione.c), [b.c](material/2025-esercitazione-10-b-soluzione.c), [c.c](material/2025-esercitazione-10-c-soluzione.c), [grafico](material/2025-esercitazione-10-soluzione.py) |
 
 ## Lezioni
 
