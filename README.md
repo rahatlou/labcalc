@@ -16,6 +16,7 @@
 | 2026-11-26/27 | Generazione di numeri casuali e funzioni con passaggio per valore. Scatter plot e istogrammi multipli con Python | [pdf](material/2026-esercitazione-07.pdf) | [masterchef_e7.c](material/masterchef_e7.c), [grani_e7.py](material/grani_e7.py) |
 | 2026-12-03/04 | Studio probabilistico del gioco Tris: uso di funzioni ed array 2D | [pdf](material/2026-esercitazione-08.pdf) | [partite_for.c](material/partite_for.c), [partite_while.c](material/partite_while.c), [partite_dowhile.c](material/partite_dowhile.c), [partite.py](material/partite.py) |
 | 2026-12-10/11 | Simulazione del gioco Ponte di Vetro. Uso di puntatori per passaggio di array alle funzioni | [pdf](material/2026-esercitazione-09.pdf) | [ponte.c](material/ponte.c), [ponte_for.c](material/ponte_for.c), [ponte.py](material/ponte.py) |
+| 2026-12-17/18 | Il gioco dell'oca: funzioni, passaggio per valore e per puntatore | [pdf](material/2026-esercitazione-10.pdf) | [oca.c](material/oca.c), [oca.py](material/oca.py) |
 <!--
 | 2025-10-13/16/17 | Nozioni base di Linux. Uso di editor di testo e primo programma in C. | [Linux](material/linux-abc.pdf), [pdf](material/esercitazione-01.pdf) |
 | 2025-10-20/23/24 | Uso della libreria matematica, costrutti `if/else` e `do/while`. | [pdf](material/esercitazione-02.pdf), [gwave.c](material/gwave.c), [gwavebis.c](material/gwavebis.c) |
