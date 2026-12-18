@@ -4,7 +4,7 @@
 #include <math.h>
 
 // pt: 2 uso direttive pre-compilatore
-#define NPMAX 10000
+#define NF 10000
 #define XMIN -1.
 #define XMAX 1.
 
@@ -14,9 +14,9 @@ double uniforme(double, double);
 // pt: 2 interfaccia
 double func(double);
 // pt: 2 interfaccia
-void riempi(double [NPMAX][2], int);
+void riempi(double [NF][2], int);
 // pt: 2 interfaccia
-void maxMin(double [NPMAX][2], int, double*, double*);
+void maxMin(double [NF][2], int, double*, double*);
 // pt: 2 interfaccia
 double integrale(double, double, int);
 
@@ -27,7 +27,7 @@ int main() {
 
     // pt: 2 corrette variabili e dimensione array
     int Np;
-    double valori[NPMAX][2] = {0};
+    double valori[NF][2];
     double area;
     double ymin, ymax;
     int j;
@@ -41,10 +41,10 @@ int main() {
     }
 
     // riempi array con NMAX valori
-    riempi(valori, NPMAX);
+    riempi(valori, NF);
 
     // trova min e max di f(x)
-    maxMin(valori, NPMAX, &ymax, &ymin);
+    maxMin(valori, NF, &ymax, &ymin);
 
     //pt: 2 corretto ciclo 
     // calcolo integrale con numero crescente di punti
@@ -70,22 +70,28 @@ double func(double x) {
 }
 
 // pt: 3 corretto riempimento array
-void riempi(double mat[NPMAX][2], int  np) {
+void riempi(double mat[NF][2], int  np) {
     int i;
+    double dx = (XMAX-XMIN)/(np-1);
+    
     for(i=0; i<np; i++) {
+        // riempie l'array con valori equidistanti
+        //mat[i][0]=XMIN+i*dx;
+        // riempie l'array con valori casuali
         mat[i][0] = uniforme(XMIN, XMAX);
+        
         mat[i][1] = func(mat[i][0]);
     }
 
 }
 
 // pt: 4 corretta determinazione min e max
-void maxMin(double mat[NPMAX][2], int n, double* max, double* min) {
-    *max = -1;
-    *min = 1000.;
+void maxMin(double mat[NF][2], int n, double* max, double* min) {
+    *max = mat[0][1];
+    *min = mat[0][1];
     int i;
     // ciclo sui valori di f(x)
-    for(i=0; i<n; i++ ) {
+    for(i=1; i<n; i++ ) {
         // massimo
         if(mat[i][1]>*max) *max = mat[i][1];
         // minimo
